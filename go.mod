@@ -20,7 +20,7 @@ require (
 	github.com/vbauerster/mpb/v8 v8.16.3
 	golang.org/x/net v0.61.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/text v0.44.0
 	gopkg.in/ini.v1 v1.68.0
 )
